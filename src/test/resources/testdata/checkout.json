@@ -1,0 +1,11 @@
+{
+  "orderComment": "Please deliver carefully during the morning shift.",
+
+  "paymentCard": {
+    "nameOnCard": "John Doe",
+    "cardNumber": "4242424242424242",
+    "cvc": "123",
+    "expiryMonth": "12",
+    "expiryYear": "2028"
+  }
+}

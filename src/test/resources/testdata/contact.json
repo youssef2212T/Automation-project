@@ -1,0 +1,11 @@
+{
+  "contactMessage": {
+    "name": "Youssef",
+    "email": "youssef.contact@example.com",
+    "subject": "Product review",
+    "message": "The product arrived as shown in the picture.",
+    "attachment": "files/attachment.png"
+  },
+
+  "subscriptionEmail": "subscriber.autotest@example.com"
+}

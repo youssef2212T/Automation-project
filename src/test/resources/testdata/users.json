@@ -1,0 +1,28 @@
+{
+  "emailPrefix": "qa.autotest",
+  "emailDomain": "example.com",
+
+  "user": {
+    "title": "Mr",
+    "name": "Youssef",
+    "password": "Test@12345",
+    "birthDay": "22",
+    "birthMonth": "December",
+    "birthYear": "2001",
+    "firstName": "Youssef",
+    "lastName": "Tamer",
+    "company": "EDGES",
+    "address1": "1st Settlement",
+    "address2": "New Cairo",
+    "country": "New Zealand",
+    "state": "Cairo",
+    "city": "4th Block",
+    "zipcode": "11385",
+    "mobileNumber": "01012345678"
+  },
+
+  "invalidLogin": {
+    "email": "no.such.user.12345@example.com",
+    "password": "WrongPassword!1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "categories": [
+    { "parent": "Women", "subCategoryId": 1, "expectedTitle": "WOMEN - DRESS PRODUCTS" },
+    { "parent": "Men",   "subCategoryId": 3, "expectedTitle": "MEN - TSHIRTS PRODUCTS" }
+  ],
+
+  "brands": ["Polo", "H&M"]
+}

@@ -1,0 +1,17 @@
+{
+  "products": {
+    "blueTop":   { "id": 1, "name": "Blue Top",   "price": "Rs. 500" },
+    "menTshirt": { "id": 2, "name": "Men Tshirt", "price": "Rs. 400" }
+  },
+
+  "searchTerm": "Blue Top",
+  "bulkQuantity": "4",
+
+  "detailLabels": ["Category:", "Availability:", "Condition:", "Brand:"],
+
+  "review": {
+    "name": "Youssef",
+    "email": "youssef.reviewer@example.com",
+    "text": "Product quality is good and it arrived as intended."
+  }
+}

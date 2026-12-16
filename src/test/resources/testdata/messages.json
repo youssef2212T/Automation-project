@@ -1,0 +1,17 @@
+{
+  "existingEmail": "Email Address already exist!",
+  "invalidLogin": "Your email or password is incorrect!",
+  "contactSuccess": "Your details have been submitted successfully",
+  "subscriptionSuccess": "You have been successfully subscribed",
+  "allProductsTitle": "ALL PRODUCTS",
+  "searchedProductsTitle": "Searched Products",
+  "shoppingCartBreadcrumb": "Shopping Cart",
+  "addressDetails": "Address Details",
+  "cartEmpty": "Cart is empty!",
+  "orderConfirmed": "Congratulations! Your order has been confirmed!",
+  "reviewThanks": "Thank you for your review.",
+  "categoryHeader": "CATEGORY",
+  "recommendedItemsTitle": "recommended items",
+  "testCasesPath": "/test_cases",
+  "invoicePrefix": "invoice"
+}
